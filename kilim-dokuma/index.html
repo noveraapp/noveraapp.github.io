@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Kilim Dokuma: Blok Bulmaca</title><meta name="description" content="Her bölümde bir Anadolu motifi dokuduğun blok bulmaca. A block puzzle where every level weaves one Anatolian motif."><link rel="icon" href="ikon.png"><link rel="apple-touch-icon" href="ikon.png"><link rel="stylesheet" href="fonts.css">
+<style>
+:root{--madder:#9e2026;--saffron:#eba92f;--wool:#f6ecd6;--ink:#2a1510;--soft:#6d4a38;--cizgi:#d9bf8a;color-scheme:light;--manzara:url(gunduz.webp)}
+@media(prefers-color-scheme:dark){:root{--wool:#1f110c;--ink:#f6ead2;--soft:#d9bd9a;--madder:#f0797c;--cizgi:#5a3a2a;color-scheme:dark;--manzara:url(gece.webp)}}
+*{box-sizing:border-box}html{-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--wool);color:var(--ink);font:500 17px/1.6 "Kilim Metin",-apple-system,"Segoe UI",Roboto,sans-serif}
+h1,h2,h3{font-family:"Kilim Baslik",-apple-system,"Segoe UI",sans-serif;font-weight:900;line-height:1.2;text-wrap:balance}
+a{color:var(--madder);text-underline-offset:3px}a:focus-visible,button:focus-visible{outline:3px solid var(--saffron);outline-offset:3px;border-radius:6px}
+.ic{max-width:680px;margin:0 auto;padding:0 20px}
+.dil{position:absolute;z-index:2;top:max(14px,env(safe-area-inset-top));right:16px;display:flex;gap:4px;background:#2a1510;border-radius:12px;padding:4px}
+.dil button{font:900 14px/1 "Kilim Baslik",sans-serif;color:#f6ead2;background:none;border:0;border-radius:9px;min-width:44px;height:36px;cursor:pointer}.dil button[aria-pressed=true]{background:var(--saffron);color:#2a1510}
+.bordur{height:36px;background:url(bordur.webp) center/216px 36px repeat-x}
+footer{padding:26px 0 40px;color:var(--soft);font-size:15px}footer p{margin:0 0 6px}
+html[lang=tr] [data-l=en],html[lang=en] [data-l=tr]{display:none}
+
+.tepe{position:relative;min-height:min(74svh,560px);display:grid;place-items:center;background:var(--manzara) center/cover}
+.tepe img{width:min(78vw,460px);height:auto;display:block;margin:0 auto;filter:drop-shadow(0 10px 18px rgba(20,8,4,.35))}
+.soz h1{font-size:clamp(26px,6.4vw,40px);margin:38px 0 12px;color:var(--madder)}.soz p{margin:0 0 14px;max-width:60ch}
+.yakin{font-weight:700}
+.ekran{display:flex;gap:14px;overflow-x:auto;scroll-snap-type:x proximity;padding:26px 20px 34px;justify-content:safe center;-webkit-overflow-scrolling:touch}
+.ekran img{flex:none;width:min(62vw,250px);height:auto;border-radius:26px;border:5px solid #2a1510;scroll-snap-align:center;background:#2a1510}
+.yardim h2{font-size:23px;margin:30px 0 6px}.yardim h3{font:700 17px/1.45 "Kilim Metin",sans-serif;margin:18px 0 2px}.yardim p{margin:0 0 10px;color:var(--soft)}
+.yardim{padding-bottom:30px}
+</style>
+<script data-tr="Kilim Dokuma: Blok Bulmaca" data-en="Kilim Dokuma: Block Puzzle">(function(){var k='kilim-dil',l=null;try{l=localStorage.getItem(k)}catch(e){}if(!l)l=/^tr/i.test(navigator.language||'tr')?'tr':'en';
+var ad={tr:document.currentScript.dataset.tr,en:document.currentScript.dataset.en};
+function sec(x,yaz){document.documentElement.lang=x;document.title=ad[x];if(yaz)try{localStorage.setItem(k,x)}catch(e){}document.querySelectorAll('.dil button').forEach(function(b){b.setAttribute('aria-pressed',b.value===x)})}
+document.documentElement.lang=l;document.addEventListener('DOMContentLoaded',function(){sec(l);document.querySelector('.dil').addEventListener('click',function(e){var b=e.target.closest('button');if(b)sec(b.value,true)})})})()</script>
+</head><body>
+<div class="dil" role="group" aria-label="Dil / Language"><button value="tr" aria-pressed="true">TR</button><button value="en" aria-pressed="false">EN</button></div>
+<header class="tepe"><img src="logo.webp" width="900" height="474" alt="Kilim Dokuma"></header>
+<div class="bordur"></div>
+<main>
+<div class="ic soz">
+<div data-l="tr"><h1>Blokları yerleştir, kilimi doku</h1><p>Kilim Dokuma, her bölümde bir Anadolu motifi dokuduğun sakin bir blok bulmaca. Sırayı ya da sütunu doldur, ipler kilime geçsin. On motif bir kilim eder, kilimler seni Kapadokya'dan Van Gölü'ne götürür.</p><p class="yakin">Yakında App Store'da.</p></div>
+<div data-l="en"><h1>Place the blocks, weave the kilim</h1><p>Kilim Dokuma is a calm block puzzle where every level weaves one Anatolian motif. Fill a row or a column and the threads move into the kilim. Ten motifs make a kilim, and the kilims take you from Cappadocia to Lake Van.</p><p class="yakin">Coming soon to the App Store.</p></div>
+</div>
+<div class="ekran" data-l="tr" tabindex="0" role="region" aria-label="Oyundan ekranlar"><img src="ev.webp" width="590" height="1279" alt="Ana sayfa: yarısı dokunmuş kilim ve Oyna düğmesi" loading="lazy"><img src="oyun.webp" width="590" height="1279" alt="Oyun ekranı: motifli bloklar, kalan sıra ve hamle sayısı" loading="lazy"><img src="harita.webp" width="590" height="1279" alt="Harita: Bodrum, Mardin ve İstanbul durakları" loading="lazy"></div>
+<div class="ekran" data-l="en" tabindex="0" role="region" aria-label="Screens from the game"><img src="ev-en.webp" width="590" height="1279" alt="Home: a half woven kilim and the Play button" loading="lazy"><img src="oyun-en.webp" width="590" height="1279" alt="Game screen: motif blocks, lines and moves left" loading="lazy"><img src="harita-en.webp" width="590" height="1279" alt="Map: the Bodrum, Mardin and Istanbul stops" loading="lazy"></div>
+<div class="bordur"></div>
+<div class="ic yardim" id="destek">
+<div data-l="tr"><h2>Yardım</h2>
+<h3>Yeni telefona geçtim, ilerlemem gelir mi?</h3><p>Gelir. İki telefonda da aynı Apple hesabı ve iCloud açık olmalı. Oyunu yükleyip aç, kaldığın bölümden devam edersin.</p>
+<h3>Oynama hakkım bitti, ne yapabilirim?</h3><p>Her 20 dakikada bir hak gelir. Beklemek istemezsen kısa bir video izleyerek hak alabilirsin. Sonsuz modda hak harcanmaz.</p>
+<h3>Video izledim ama ödül gelmedi</h3><p>Video sonuna kadar izlenince ödül verilir. Yine de gelmediyse bölüm numaranı yazıp bize haber ver.</p>
+<h3>Bir sorun buldum ya da önerim var</h3><p><a href="mailto:sarierdevelop@gmail.com?subject=Kilim%20Dokuma">sarierdevelop@gmail.com</a> adresine yaz. iPhone modelini ve bölüm numarasını eklersen daha çabuk buluruz.</p></div>
+<div data-l="en"><h2>Help</h2>
+<h3>I have a new phone. Will I keep my progress?</h3><p>Yes. Both phones need the same Apple Account with iCloud turned on. Install and open the game, and you continue from the same level.</p>
+<h3>I ran out of plays. What can I do?</h3><p>You get one play every 20 minutes. If you would rather not wait, watch a short video to get one. Endless mode never uses plays.</p>
+<h3>I watched a video but got no reward</h3><p>The reward comes when the video is watched to the end. If it still did not arrive, write to us with your level number.</p>
+<h3>I found a problem or have an idea</h3><p>Write to <a href="mailto:sarierdevelop@gmail.com?subject=Kilim%20Dokuma">sarierdevelop@gmail.com</a>. Your iPhone model and level number help us find it faster.</p></div>
+</div>
+</main>
+<div class="bordur"></div>
+<footer><div class="ic"><p>Sarier Studio, <a href="mailto:sarierdevelop@gmail.com">sarierdevelop@gmail.com</a></p><p><span data-l="tr"><a href="gizlilik.html">Gizlilik politikası</a></span><span data-l="en"><a href="gizlilik.html">Privacy policy</a></span></p></div></footer>
+</body></html>
