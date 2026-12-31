@@ -1,0 +1,36 @@
+/* Novera sitesi: bütün sayfaların ortak stili */
+@font-face{font-family:"Plus Jakarta Sans";font-weight:500;font-display:swap;src:url(yazi/jakarta-500.woff) format("woff")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:700;font-display:swap;src:url(yazi/jakarta-700.woff) format("woff")}
+@font-face{font-family:"Plus Jakarta Sans";font-weight:800;font-display:swap;src:url(yazi/jakarta-800.woff) format("woff")}
+:root{--masa:#12382a;--masa2:#1b4f3b;--nane:#7be3ae;--tabak:#fbf9f3;--zemin:#f4f8f5;--kart:#fff;--yazi:#1a2b22;--ikincil:#4d6257;--cizgi:#d8e5dd;--yesil:#15774a;
+/* gizlilik, koşullar ve lisans sayfalarının içinde kullanılan eski adlar */
+--bg:var(--zemin);--card:var(--kart);--text:var(--yazi);--sub:var(--ikincil);--muted:var(--ikincil);--line:var(--cizgi);--priD:var(--yesil);--pri:var(--nane);color-scheme:light dark}
+@media(prefers-color-scheme:dark){:root{--zemin:#0f1713;--kart:#16211b;--yazi:#e8f1ec;--ikincil:#a9bcb1;--cizgi:#293a31;--yesil:#6fdba4;--masa:#0f2c21;--masa2:#174333}}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%;scroll-behavior:smooth}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition:none!important}}
+body{margin:0;background:var(--zemin);color:var(--yazi);font:500 17px/1.6 "Plus Jakarta Sans",-apple-system,Roboto,"Segoe UI",sans-serif}
+h1,h2,h3{font-weight:800;line-height:1.2;text-wrap:balance}
+a{color:var(--yesil);text-underline-offset:3px}
+a:focus-visible,button:focus-visible,summary:focus-visible{outline:3px solid var(--nane);outline-offset:3px;border-radius:8px}
+.ic{max-width:1080px;margin:0 auto;padding:0 20px}
+[data-l]{display:none}html[lang=tr] [data-l=tr],html[lang=en] [data-l=en]{display:revert}
+
+.ust{background:var(--masa);color:#fff}
+.ust nav{display:flex;align-items:center;gap:18px;padding:14px 0}
+.marka{display:flex;align-items:center;gap:10px;margin-right:auto;color:#fff;font-weight:800;font-size:19px;text-decoration:none}
+.marka img{border-radius:50%;display:block}
+.ust nav .bag{color:#fff;font-weight:700;font-size:16px;text-decoration:none;padding:9px 2px}
+.ust nav .bag:hover{text-decoration:underline}
+.dil{display:flex;gap:2px;background:rgba(255,255,255,.12);border-radius:12px;padding:3px}
+.dil button{font-family:inherit;font-weight:700;font-size:15px;line-height:1;color:#fff;background:none;border:0;border-radius:9px;min-width:42px;height:38px;cursor:pointer}
+.dil button[aria-pressed=true]{background:#fff;color:#12382a}
+
+.doc{max-width:760px;margin:28px auto;overflow-wrap:break-word}
+.doc h1{font-size:30px;margin:0 0 8px}.doc h2{font-size:21px;margin:34px 0 8px}
+.doc p,.doc li{color:var(--ikincil)}
+
+.alt{border-top:1px solid var(--cizgi);margin-top:48px;padding:26px 0 44px;font-size:15px;color:var(--ikincil)}
+.alt ul{list-style:none;display:flex;flex-wrap:wrap;gap:4px 22px;margin:0 0 12px;padding:0}
+.alt li a{display:inline-block;padding:7px 0}
+.alt p{margin:0}
