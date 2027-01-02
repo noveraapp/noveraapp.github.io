@@ -41,3 +41,4 @@
 .ara input{font-family:inherit;font-size:18px;width:100%;box-sizing:border-box;padding:14px 16px;border-radius:13px;border:2px solid transparent;background:#fff;color:#17211c}.ara input:focus{outline:0;border-color:var(--nane)}
 .grup{padding:44px 0 0}.grup h2{font-size:clamp(23px,5.4vw,28px);margin:0 0 20px}.yok{margin:44px 0 0;font-weight:700}[hidden]{display:none!important}
 @media(min-width:860px){.masa .iki{grid-template-columns:1fr 1.05fr;padding-top:34px}.masa{padding-bottom:64px}.sol{text-align:center}.sol .cevap{margin:0 auto}}
+.adim{padding-left:24px;margin:0 0 12px;max-width:66ch}.adim li{padding:5px 0 5px 4px;scroll-margin-top:90px}.adim li::marker{font-weight:700;color:var(--yesil)}
